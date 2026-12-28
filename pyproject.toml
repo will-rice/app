@@ -3,40 +3,40 @@ name = "app"
 version = "0.1.0"
 description = "A app template."
 readme = "README.md"
-authors = [{ name = "Will Rice", email = "wrice20@gmail.com" }]
 requires-python = ">=3.13"
+authors = [{ name = "Will Rice", email = "wrice20@gmail.com" }]
 dependencies = [
-  "gradio>=6.28.0",
-  "mypy>=2.3.1",
-  "pre-commit>=4.6.2",
+  "gradio>=6.34.0",
+  "mypy>=2.5.0",
+  "pre-commit>=4.7.0",
   "pydocstyle>=6.3.0",
-  "pytest>=9.1.1",
-  "python-dotenv>=1.2.3",
-  "ruff>=0.16.8",
+  "pytest>=9.2.0",
+  "python-dotenv>=1.2.5",
+  "ruff>=0.17.8",
 ]
 
+[project.scripts]
+app = "app.app:main"
+
 [build-system]
-requires = ["uv_build>=0.12.18"]
+requires = ["uv_build>=0.14.0"]
 build-backend = "uv_build"
-
-[tool.uv.build-backend]
-module-name = ["app"]
-
-[tool.ruff.lint.isort]
-known-first-party = ["app"]
-
-[tool.ruff.lint]
-select = ["C", "E", "F", "I", "W", "D", "N", "B"]
-ignore = ["D107"]
-exclude = [".venv"]
-
-[tool.ruff.lint.pydocstyle]
-convention = "google"
 
 [tool.mypy]
 ignore_missing_imports = true
 follow_imports_for_stubs = true
 exclude = [".venv"]
 
-[project.scripts]
-app = "app.app:main"
+[tool.ruff.lint]
+select = ["C", "E", "F", "I", "W", "D", "N", "B", "ASYNC", "BLE", "DTZ", "LOG", "PGH", "PLE", "PLW", "RUF"]
+ignore = ["D107"]
+exclude = [".venv"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.uv.build-backend]
+module-name = ["app"]
