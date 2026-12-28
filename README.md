@@ -28,7 +28,7 @@ A Python application template built with Gradio for quick web app development.
    ```
 
 3. **Access the app:**
-   Open your browser to `http://localhost:80`
+   Open your browser to `http://localhost:7860`
 
 ### Docker
 

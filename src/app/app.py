@@ -7,7 +7,7 @@ def main():
     """Main function for the app."""
     with gr.Blocks() as demo:
         gr.Markdown("# Hello World")
-    demo.launch(server_port=80, server_name="0.0.0.0")
+    demo.launch(server_port=7860, server_name="0.0.0.0")
 
 
 if __name__ == "__main__":
