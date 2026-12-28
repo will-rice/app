@@ -28,7 +28,7 @@ follow_imports_for_stubs = true
 exclude = [".venv"]
 
 [tool.ruff.lint]
-select = ["C", "E", "F", "I", "W", "D", "N", "B"]
+select = ["C", "E", "F", "I", "W", "D", "N", "B", "ASYNC", "BLE", "DTZ", "LOG", "PGH", "PLE", "PLW", "RUF"]
 ignore = ["D107"]
 exclude = [".venv"]
 
